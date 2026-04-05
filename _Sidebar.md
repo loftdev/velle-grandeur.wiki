@@ -2,6 +2,8 @@
 - [[Documentation-Index]]
 - [[A-1-Project-Overview]]
 - [[A-2-Architecture-and-Repository-Map]]
+- [[A-3-Technology-Stack]]
+- [[A-4-Multi-Tenant-Roadmap]]
 - [[B-1-Local-Setup-and-Environment]]
 - [[B-2-Supabase-Setup-and-Deployment-Notes]]
 - [[C-1-Database-Schema-and-Storage]]
